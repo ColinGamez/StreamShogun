@@ -2,11 +2,11 @@
   "provider": "NAVER",
   "channelSelection": "all",
   "fetchDays": 2,
-  "generatedAt": "2026-12-01T01:17:47.709646+00:00",
+  "generatedAt": "2026-12-01T12:57:50.671611+00:00",
   "sourceProject": "https://github.com/epg2xml/epg2xml",
   "output": "korea-naver.xml.gz",
   "channels": 471,
-  "programmes": 26938,
-  "xmlBytes": 10017378,
-  "gzipBytes": 586872
+  "programmes": 27245,
+  "xmlBytes": 10218718,
+  "gzipBytes": 609605
 }
